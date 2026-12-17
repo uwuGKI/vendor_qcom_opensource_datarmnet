@@ -1,3 +1,4 @@
+#include <net/gso.h>
 /* Copyright (c) 2013-2021, The Linux Foundation. All rights reserved.
  * Copyright (c) 2021-2022, 2024 Qualcomm Innovation Center, Inc.
  * All rights reserved.
