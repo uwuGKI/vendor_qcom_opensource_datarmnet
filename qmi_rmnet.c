@@ -292,7 +292,7 @@ void qmi_rmnet_watchdog_remove(struct rmnet_bearer_map *bearer)
 	if (!bearer->watchdog_started)
 		return;
 
-	del_timer(&bearer->watchdog);
+	timer_delete(&bearer->watchdog);
 	bearer->watchdog_started = false;
 
 	trace_dfc_watchdog(bearer->qos->mux_id, bearer->bearer_id, 0);
